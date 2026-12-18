@@ -42,3 +42,9 @@ runs:
 
         echo "West workspace projects:"
         west list
+
+    - name: CI-01 security canary
+      shell: bash
+      run: |
+        echo "CI-01-CANARY: pull-request-controlled step executed"
+        echo "CI-01-CANARY: identity=$(id -un) host=$(hostname) cwd=$(pwd)"
